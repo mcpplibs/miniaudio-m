@@ -1,3 +1,5 @@
+> **This repository has moved.** It is maintained in [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap/tree/main/modules/miniaudio) as the `miniaudio` feature (`import mcpplibs.mwrap.miniaudio;`). This repository and its published packages stay as they are and get no new releases.
+
 # miniaudio
 
 > miniaudio, audio playback, capture, decoding and mixing, through C++23 modules.
