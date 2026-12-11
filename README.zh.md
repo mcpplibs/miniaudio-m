@@ -1,3 +1,5 @@
+> **本仓库已迁移。**它现在在 [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap/tree/main/modules/miniaudio) 中作为 `miniaudio` feature 统一维护（`import mcpplibs.mwrap.miniaudio;`）。本仓库和已发布的包保持原样，不再发布新版本。
+
 # miniaudio
 
 > 以 C++23 模块使用 miniaudio——音频播放、采集、解码与混音。
